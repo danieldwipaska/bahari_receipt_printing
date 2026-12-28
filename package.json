@@ -18,6 +18,7 @@
   "homepage": "https://github.com/danieldwipaska/bahari_receipt_printing#readme",
   "dependencies": {
     "dotenv": "^16.5.0",
-    "express": "^5.1.0"
+    "express": "^5.1.0",
+    "webstring-agent-sdk": "git+https://github.com/danieldwipaska/webstring-agent-sdk.git"
   }
 }
