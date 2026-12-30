@@ -19,6 +19,6 @@
   "dependencies": {
     "dotenv": "^16.5.0",
     "express": "^5.1.0",
-    "webstring-agent-sdk": "git+https://github.com/danieldwipaska/webstring-agent-sdk.git"
+    "webstring-agent-sdk": "git+https://github.com/danieldwipaska/webstring-agent-sdk.git#v1.0.0"
   }
 }
